@@ -1,0 +1,3 @@
+como quedo impreso:
+Nombre del autor del segundo post: Tiziano Morales
+{'id': 2, 'titulo': 'Qué es Django', 'autor': {'nombre': 'Tiziano Morales', 'bio': 'Desarrollador de software con experiencia en Python y desarrollo web. Apasionado por la tecnología y la innovación.', 'especialidades': 'Python', 'redes_sociales': ['twitter : @tizianomorales', 'linkedin : tizianomorales']}, 'tags': ['Python', 'Django', 'Web'], 'estado': 'borrador'}
